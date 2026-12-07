@@ -12,32 +12,23 @@ main:
     authors: Feng, Siling and Yang, Ziqiang and Huang, Mengxing
     conference_short: Information
     conference: Information
-    pdf: https://www.mdpi.com/2078-2489/8/4/115
+    pdf: https://www.mdpi.com/2078-2489/8/3/83
     notes: Accepted
-    image: ./assets/img/dpzsl-cover.webp
+    image: ./assets/img/bbo-cover.webp
 
   - title: Predicting DNA Motifs by Using Multi-Objective Hybrid Adaptive Biogeography-Based Optimization
     authors: Feng, Siling and Yang, Ziqiang and Huang, Mengxing
     conference_short: Information
     conference: Information
-    pdf: https://www.mdpi.com/2078-2489/8/3/83
+    pdf: https://www.mdpi.com/2078-2489/8/4/115
     notes: Accepted
-    image: ./assets/img/dpzsl-cover.webp
-
+    image: ./assets/img/dna-cover.webp
+    
   - title: Biogeography-Based Optimization of the Portfolio Optimization Problem with Second Order Stochastic Dominance Constraints
     authors: Ye, Tao and Yang, Ziqiang and Feng, Siling
     conference_short: Algorithms
     conference: Algorithms
     pdf: https://www.mdpi.com/1999-4893/10/3/100
     notes: Accepted
-    image: ./assets/img/dpzsl-cover.webp
+    image: ./assets/img/portfolio2017.webp
 
-  - title: "Mnemonics Training: Multi-Class Incremental Learning without Forgetting"
-    authors: <strong>Yaoyao Liu</strong>, Yuting Su, An-An Liu, Bernt Schiele, Qianru Sun
-    conference_short: CVPR
-    conference: IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2020.
-    pdf: https://arxiv.org/pdf/2002.10211.pdf
-    code: https://github.com/yaoyao-liu/class-incremental-learning/tree/main/mnemonics-training
-    page: https://class-il.mpi-inf.mpg.de/mnemonics/
-    notes: Oral Presentation
-    image: ./assets/img/teaser_example.webp
