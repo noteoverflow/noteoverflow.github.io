@@ -1,11 +1,34 @@
 main:
 
   - title: Dual Projective Zero-Shot Learning Using Text Descriptions
-    authors: Y. Rao, Z. Yang, S. Zeng, Q. Wang, and J. Pu
+    authors: Rao, Yunbo and Yang, Ziqiang and Zeng, Shaoning and Wang, Qifeng and Pu, Jiansu
     conference_short: TOMM
     conference: ACM Trans. Multimedia Comput. Commun. Appl.
     pdf: https://dl.acm.org/doi/10.1145/3514247
-    bibtex: https://bib.yliu.me/MICCAI23.txt
+    notes: Accepted
+    image: ./assets/img/dpzsl-cover.webp
+
+  - title: Hybridizing Adaptive Biogeography-Based Optimization with Differential Evolution for Multi-Objective Optimization Problems
+    authors: Feng, Siling and Yang, Ziqiang and Huang, Mengxing
+    conference_short: Information
+    conference: Information
+    pdf: https://www.mdpi.com/2078-2489/8/4/115
+    notes: Accepted
+    image: ./assets/img/dpzsl-cover.webp
+
+  - title: Predicting DNA Motifs by Using Multi-Objective Hybrid Adaptive Biogeography-Based Optimization
+    authors: Feng, Siling and Yang, Ziqiang and Huang, Mengxing
+    conference_short: Information
+    conference: Information
+    pdf: https://www.mdpi.com/2078-2489/8/3/83
+    notes: Accepted
+    image: ./assets/img/dpzsl-cover.webp
+
+  - title: Biogeography-Based Optimization of the Portfolio Optimization Problem with Second Order Stochastic Dominance Constraints
+    authors: Ye, Tao and Yang, Ziqiang and Feng, Siling
+    conference_short: Algorithms
+    conference: Algorithms
+    pdf: https://www.mdpi.com/1999-4893/10/3/100
     notes: Accepted
     image: ./assets/img/dpzsl-cover.webp
 
