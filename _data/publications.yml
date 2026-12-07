@@ -7,6 +7,7 @@ main:
     pdf: https://dl.acm.org/doi/10.1145/3514247
     bibtex: https://bib.yliu.me/MICCAI23.txt
     notes: Accepted
+    image: ./assets/img/dpzsl-cover.webp
 
   - title: "Mnemonics Training: Multi-Class Incremental Learning without Forgetting"
     authors: <strong>Yaoyao Liu</strong>, Yuting Su, An-An Liu, Bernt Schiele, Qianru Sun
