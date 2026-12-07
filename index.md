@@ -4,19 +4,13 @@ layout: homepage
 
 ## About Me
 
-I am a Ph.D. student at ...
+I hold a Master's degree in Computer Science, with a research background in representation learning and computer vision. My previous research focused on generalized zero-shot learning, particularly semantic–visual alignment and knowledge transfer for recognizing unseen categories.
 
 ## Research Interests
 
-- **Computer Vision:** image recognition, image generation, video captioning
-- **Machine Learning:** meta-learning, incremental learning, transfer learning
+- **Machine Learning:** representation learning, transfer learning, Image Processing, and knowledge transfer across heterogeneous sources
+- **Programming Language Theory** dependent type system, effect system, static analysis
 
-## News
-
-- **[Feb. 2020]** Our paper about incremental learning is accepted to CVPR 2020.
-- **[Feb. 2020]** We will host the ACM Multimedia Asia 2020 conference in Singapore!
-- **[Sept. 2019]** Our paper about few-shot learning is accepted to NeurIPS 2019.
-- **[Mar. 2019]** Our paper about few-shot learning is accepted to CVPR 2019.
 
 {% include_relative _includes/publications.md %}
 
